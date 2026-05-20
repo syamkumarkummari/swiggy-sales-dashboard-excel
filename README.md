@@ -48,8 +48,7 @@ The dashboard provides business insights using charts, KPIs, slicers, and data v
 
 ## Dashboard Preview
 
-![Dashboard Preview]
-(dashboard-preview.png)
+![Dashboard Preview](dashboard-preview.png)
 
 ---
 
